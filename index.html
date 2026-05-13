@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Pra Minha Preta 🤎</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:'Playfair Display', serif;
+background:linear-gradient(180deg,#ff4f8b,#ff7eb3);
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:flex-start;
+padding:25px;
+overflow-x:hidden;
+overflow-y:auto;
+color:white;
+text-align:center;
+position:relative;
+}
+
+.container{
+width:100%;
+max-width:500px;
+animation:fade 1s ease;
+z-index:2;
+margin-top:40px;
+margin-bottom:40px;
+}
+
+h1{
+font-size:50px;
+margin-bottom:15px;
+text-shadow:0 0 18px rgba(255,255,255,0.7);
+}
+
+.subtitle{
+font-size:24px;
+margin-bottom:35px;
+text-shadow:0 0 10px rgba(255,255,255,0.4);
+}
+
+.buttons{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:15px;
+margin-bottom:25px;
+}
+
+button{
+border:none;
+border-radius:22px;
+padding:22px;
+font-size:24px;
+font-family:'Playfair Display', serif;
+cursor:pointer;
+transition:0.3s;
+font-weight:bold;
+}
+
+button:hover{
+transform:scale(1.04);
+}
+
+.music{
+background:#ffe6ef;
+color:#ff3f7f;
+}
+
+.videoBtn{
+background:#ffe6ef;
+color:#ff3f7f;
+}
+
+.open{
+background:white;
+color:#ff3f7f;
+}
+
+.close{
+background:#ff0055;
+color:white;
+}
+
+.card{
+display:none;
+animation:fade 0.7s ease;
+margin-top:15px;
+}
+
+.cardText{
+font-size:34px;
+margin-bottom:18px;
+text-shadow:0 0 12px rgba(255,255,255,0.7);
+}
+
+.message{
+font-size:22px;
+margin-bottom:25px;
+line-height:1.5;
+padding:0 10px;
+text-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.card img{
+width:100%;
+border-radius:25px;
+box-shadow:0 0 30px rgba(255,255,255,0.5);
+}
+
+video{
+width:100%;
+border-radius:25px;
+box-shadow:0 0 30px rgba(255,255,255,0.5);
+}
+
+.hearts{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+overflow:hidden;
+z-index:1;
+pointer-events:none;
+}
+
+.hearts span{
+position:absolute;
+font-size:34px;
+opacity:0.45;
+animation:fall linear infinite;
+filter:blur(0.3px);
+}
+
+@keyframes fall{
+
+0%{
+transform:
+translateY(-120px)
+rotate(-20deg);
+opacity:0;
+}
+
+30%{
+opacity:0.45;
+}
+
+100%{
+transform:
+translateY(120vh)
+rotate(25deg);
+opacity:0.45;
+}
+
+}
+
+@keyframes fade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+.cardText,
+.message,
+.subtitle{
+
+animation:textFade 1.5s ease;
+
+}
+
+@keyframes textFade{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="hearts">
+
+<span style="left:5%; animation-duration:7s;">🤎</span>
+
+<span style="left:15%; animation-duration:10s;">❤️</span>
+
+<span style="left:25%; animation-duration:8s;">🩷</span>
+
+<span style="left:38%; animation-duration:11s;">🤎</span>
+
+<span style="left:50%; animation-duration:7s;">❤️</span>
+
+<span style="left:62%; animation-duration:9s;">🩷</span>
+
+<span style="left:75%; animation-duration:8s;">🤎</span>
+
+<span style="left:88%; animation-duration:12s;">❤️</span>
+
+</div>
+
+<div class="container">
+
+<h1>Pra Minha Preta 🤎</h1>
+
+<p class="subtitle">
+Eu fiz uma surpresa especial para você 🤎
+</p>
+
+<div class="buttons">
+
+<button class="music" onclick="toggleMusic()">
+🎵 Música
+</button>
+
+<button class="videoBtn" onclick="toggleVideo()">
+🎥 Vídeo
+</button>
+
+<button class="open" onclick="abrirFoto()">
+Abrir 🤎
+</button>
+
+<button class="close" onclick="fecharTudo()">
+Fechar 🤎
+</button>
+
+</div>
+
+<div class="card" id="fotoCard">
+
+<div class="cardText">
+Eu te amo, minha preta 🤎
+</div>
+
+<div class="message">
+Você é a melhor coisa que aconteceu na minha vida 🤎<br><br>
+
+Cada momento com você é especial para mim 🤎<br><br>
+
+Obrigado por existir e por fazer meus dias mais felizes 🤎
+</div>
+
+<img src="https://i.ibb.co/ycwv9WT1/1000076733.jpg">
+
+</div>
+
+<div class="card" id="videoCard">
+
+<div class="cardText">
+Nunca se esqueça que você é especial para mim 🤎
+</div>
+
+<div class="message">
+Obrigado por cada sorriso e por cada momento 🤎<br><br>
+
+Eu sou muito feliz ao seu lado e feliz por ter você como minha companheira 🤎<br><br>
+
+Nunca se esqueça que você é especial para mim 🤎<br><br>
+
+Não existe outra igual a você 🤎
+</div>
+
+<video id="video" controls playsinline>
+
+<source src="video.mp4" type="video/mp4">
+
+</video>
+
+</div>
+
+<audio id="musica" loop>
+
+<source src="musica.mp3" type="audio/mp3">
+
+</audio>
+
+</div>
+
+<script>
+
+const fotoCard =
+document.getElementById("fotoCard");
+
+const videoCard =
+document.getElementById("videoCard");
+
+const musica =
+document.getElementById("musica");
+
+const video =
+document.getElementById("video");
+
+function abrirFoto(){
+
+fotoCard.style.display = "block";
+
+videoCard.style.display = "none";
+
+video.pause();
+
+}
+
+function fecharTudo(){
+
+fotoCard.style.display = "none";
+
+videoCard.style.display = "none";
+
+video.pause();
+
+video.currentTime = 0;
+
+video.load();
+
+}
+
+function toggleMusic(){
+
+if(musica.paused){
+
+musica.play();
+
+}else{
+
+musica.pause();
+
+}
+
+}
+
+function toggleVideo(){
+
+fotoCard.style.display = "none";
+
+videoCard.style.display = "block";
+
+video.play();
+
+}
+
+</script>
+
+</body>
+</html>
